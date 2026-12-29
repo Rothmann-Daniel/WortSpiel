@@ -1,0 +1,24 @@
+{
+  "sources": [
+    "Wiktionary (English/German) via kaikki.org, CC BY-SA 4.0",
+    "wordhoard-de.csv (natema/wordhoard), CC BY-SA 4.0",
+    "verbs.sqlite (kreaton/Konjugieren -> KaikkiVerbs / Wiktionary), CC BY-SA 4.0",
+    "@langle/ru-de (German Wiktionary translation tables), CC BY-SA 4.0"
+  ],
+  "added": {
+    "nouns": 603,
+    "verbs": 2000,
+    "adjectives": 77
+  },
+  "totals": {
+    "nouns": 714,
+    "verbs": 2095,
+    "adjectives": 176
+  },
+  "ambiguous_auxiliary_verbs": 155,
+  "notes": [
+    "Curated seed entries were preserved; duplicates were skipped.",
+    "All verbs have infinitive, Perfekt and Präteritum filled.",
+    "Verb government (Valenz) is only filled for manually curated entries."
+  ]
+}

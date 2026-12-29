@@ -1,0 +1,9 @@
+{
+  "type": "verbs",
+  "input": "app/src/main/assets/seed/verbs.json",
+  "input_rows": 2095,
+  "valid_imported": 2095,
+  "requires_manual_review": 0,
+  "seed_total_after": 2095,
+  "errors": []
+}

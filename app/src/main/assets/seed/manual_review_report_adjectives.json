@@ -1,0 +1,9 @@
+{
+  "type": "adjectives",
+  "input": "app/src/main/assets/seed/adjectives.json",
+  "input_rows": 175,
+  "valid_imported": 175,
+  "requires_manual_review": 0,
+  "seed_total_after": 175,
+  "errors": []
+}

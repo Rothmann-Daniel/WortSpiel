@@ -1,0 +1,9 @@
+{
+  "type": "nouns",
+  "input": "app/src/main/assets/seed/nouns.json",
+  "input_rows": 714,
+  "valid_imported": 714,
+  "requires_manual_review": 0,
+  "seed_total_after": 714,
+  "errors": []
+}

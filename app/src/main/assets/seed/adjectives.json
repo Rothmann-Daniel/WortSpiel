@@ -1,0 +1,2372 @@
+[
+  {
+    "id": 1,
+    "lemma": "klein",
+    "translationRu": "маленький",
+    "baseForm": "klein",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "animal",
+      "food",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 2,
+    "lemma": "groß",
+    "translationRu": "большой",
+    "baseForm": "groß",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "animal",
+      "food",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 3,
+    "lemma": "alt",
+    "translationRu": "старый",
+    "baseForm": "alt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "animal",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 4,
+    "lemma": "neu",
+    "translationRu": "новый",
+    "baseForm": "neu",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "furniture",
+      "food"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 5,
+    "lemma": "gut",
+    "translationRu": "хороший",
+    "baseForm": "gut",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "animal",
+      "food",
+      "idea"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 6,
+    "lemma": "schlecht",
+    "translationRu": "плохой",
+    "baseForm": "schlecht",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "food",
+      "idea"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 7,
+    "lemma": "schön",
+    "translationRu": "красивый",
+    "baseForm": "schön",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "animal"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 8,
+    "lemma": "billig",
+    "translationRu": "дешёвый",
+    "baseForm": "billig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "food",
+      "place",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 9,
+    "lemma": "teuer",
+    "translationRu": "дорогой",
+    "baseForm": "teuer",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "food",
+      "place",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 10,
+    "lemma": "schnell",
+    "translationRu": "быстрый",
+    "baseForm": "schnell",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal",
+      "object"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 11,
+    "lemma": "langsam",
+    "translationRu": "медленный",
+    "baseForm": "langsam",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal",
+      "object"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 12,
+    "lemma": "jung",
+    "translationRu": "молодой",
+    "baseForm": "jung",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 13,
+    "lemma": "freundlich",
+    "translationRu": "дружелюбный",
+    "baseForm": "freundlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 14,
+    "lemma": "nett",
+    "translationRu": "милый",
+    "baseForm": "nett",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 15,
+    "lemma": "klug",
+    "translationRu": "умный",
+    "baseForm": "klug",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 16,
+    "lemma": "müde",
+    "translationRu": "уставший",
+    "baseForm": "müde",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 17,
+    "lemma": "stark",
+    "translationRu": "сильный",
+    "baseForm": "stark",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 18,
+    "lemma": "schwach",
+    "translationRu": "слабый",
+    "baseForm": "schwach",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 19,
+    "lemma": "wichtig",
+    "translationRu": "важный",
+    "baseForm": "wichtig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "idea",
+      "place"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 20,
+    "lemma": "interessant",
+    "translationRu": "интересный",
+    "baseForm": "interessant",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "idea",
+      "place"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 21,
+    "lemma": "langweilig",
+    "translationRu": "скучный",
+    "baseForm": "langweilig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "idea"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 22,
+    "lemma": "schwer",
+    "translationRu": "тяжёлый",
+    "baseForm": "schwer",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 23,
+    "lemma": "leicht",
+    "translationRu": "лёгкий",
+    "baseForm": "leicht",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 24,
+    "lemma": "richtig",
+    "translationRu": "правильный",
+    "baseForm": "richtig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 25,
+    "lemma": "falsch",
+    "translationRu": "неправильный",
+    "baseForm": "falsch",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 26,
+    "lemma": "warm",
+    "translationRu": "тёплый",
+    "baseForm": "warm",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "food",
+      "place"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 27,
+    "lemma": "kalt",
+    "translationRu": "холодный",
+    "baseForm": "kalt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "food",
+      "place"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 28,
+    "lemma": "frisch",
+    "translationRu": "свежий",
+    "baseForm": "frisch",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food",
+      "object"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 29,
+    "lemma": "lecker",
+    "translationRu": "вкусный",
+    "baseForm": "lecker",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 30,
+    "lemma": "süß",
+    "translationRu": "сладкий",
+    "baseForm": "süß",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 31,
+    "lemma": "sauer",
+    "translationRu": "кислый",
+    "baseForm": "sauer",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 32,
+    "lemma": "sauber",
+    "translationRu": "чистый",
+    "baseForm": "sauber",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 33,
+    "lemma": "schmutzig",
+    "translationRu": "грязный",
+    "baseForm": "schmutzig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "furniture"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 34,
+    "lemma": "hell",
+    "translationRu": "светлый",
+    "baseForm": "hell",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 35,
+    "lemma": "dunkel",
+    "translationRu": "тёмный",
+    "baseForm": "dunkel",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "furniture"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 36,
+    "lemma": "breit",
+    "translationRu": "широкий",
+    "baseForm": "breit",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "furniture"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 37,
+    "lemma": "schmal",
+    "translationRu": "узкий",
+    "baseForm": "schmal",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "furniture"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 38,
+    "lemma": "lang",
+    "translationRu": "длинный",
+    "baseForm": "lang",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "time"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 39,
+    "lemma": "kurz",
+    "translationRu": "короткий",
+    "baseForm": "kurz",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "time"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 40,
+    "lemma": "laut",
+    "translationRu": "громкий",
+    "baseForm": "laut",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal",
+      "object"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 41,
+    "lemma": "leise",
+    "translationRu": "тихий",
+    "baseForm": "leise",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal",
+      "object"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 42,
+    "lemma": "ruhig",
+    "translationRu": "спокойный",
+    "baseForm": "ruhig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 43,
+    "lemma": "bekannt",
+    "translationRu": "известный",
+    "baseForm": "bekannt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place",
+      "object",
+      "idea"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 44,
+    "lemma": "unbekannt",
+    "translationRu": "неизвестный",
+    "baseForm": "unbekannt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place",
+      "object",
+      "idea"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 45,
+    "lemma": "frei",
+    "translationRu": "свободный",
+    "baseForm": "frei",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place",
+      "object"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 46,
+    "lemma": "besetzt",
+    "translationRu": "занятый",
+    "baseForm": "besetzt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place",
+      "object"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 47,
+    "lemma": "offen",
+    "translationRu": "открытый",
+    "baseForm": "offen",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "person"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 48,
+    "lemma": "geschlossen",
+    "translationRu": "закрытый",
+    "baseForm": "geschlossen",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 49,
+    "lemma": "reich",
+    "translationRu": "богатый",
+    "baseForm": "reich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 50,
+    "lemma": "arm",
+    "translationRu": "бедный",
+    "baseForm": "arm",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 51,
+    "lemma": "gesund",
+    "translationRu": "здоровый",
+    "baseForm": "gesund",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "food"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 52,
+    "lemma": "krank",
+    "translationRu": "больной",
+    "baseForm": "krank",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A1"
+  },
+  {
+    "id": 53,
+    "lemma": "glücklich",
+    "translationRu": "счастливый",
+    "baseForm": "glücklich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 54,
+    "lemma": "traurig",
+    "translationRu": "грустный",
+    "baseForm": "traurig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 55,
+    "lemma": "höflich",
+    "translationRu": "вежливый",
+    "baseForm": "höflich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 56,
+    "lemma": "modern",
+    "translationRu": "современный",
+    "baseForm": "modern",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "furniture"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 57,
+    "lemma": "bequem",
+    "translationRu": "удобный",
+    "baseForm": "bequem",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture",
+      "place"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 58,
+    "lemma": "praktisch",
+    "translationRu": "практичный",
+    "baseForm": "praktisch",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 59,
+    "lemma": "gefährlich",
+    "translationRu": "опасный",
+    "baseForm": "gefährlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal",
+      "object",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 60,
+    "lemma": "sicher",
+    "translationRu": "безопасный",
+    "baseForm": "sicher",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 61,
+    "lemma": "nötig",
+    "translationRu": "необходимый",
+    "baseForm": "nötig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 62,
+    "lemma": "möglich",
+    "translationRu": "возможный",
+    "baseForm": "möglich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 63,
+    "lemma": "pünktlich",
+    "translationRu": "пунктуальный",
+    "baseForm": "pünktlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 64,
+    "lemma": "fleißig",
+    "translationRu": "прилежный",
+    "baseForm": "fleißig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 65,
+    "lemma": "lautlos",
+    "translationRu": "беззвучный",
+    "baseForm": "lautlos",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 66,
+    "lemma": "früh",
+    "translationRu": "ранний",
+    "baseForm": "früh",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "time"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 67,
+    "lemma": "spät",
+    "translationRu": "поздний",
+    "baseForm": "spät",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "time"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 68,
+    "lemma": "weit",
+    "translationRu": "далёкий",
+    "baseForm": "weit",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 69,
+    "lemma": "nah",
+    "translationRu": "близкий",
+    "baseForm": "nah",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place",
+      "person"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 70,
+    "lemma": "hoch",
+    "translationRu": "высокий",
+    "baseForm": "hoch",
+    "irregularStem": "hoh",
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 71,
+    "lemma": "niedrig",
+    "translationRu": "низкий",
+    "baseForm": "niedrig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 72,
+    "lemma": "voll",
+    "translationRu": "полный",
+    "baseForm": "voll",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 73,
+    "lemma": "leer",
+    "translationRu": "пустой",
+    "baseForm": "leer",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 74,
+    "lemma": "weich",
+    "translationRu": "мягкий",
+    "baseForm": "weich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture",
+      "food"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 75,
+    "lemma": "hart",
+    "translationRu": "твёрдый",
+    "baseForm": "hart",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "food"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 76,
+    "lemma": "bunt",
+    "translationRu": "пёстрый",
+    "baseForm": "bunt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "animal"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 77,
+    "lemma": "rund",
+    "translationRu": "круглый",
+    "baseForm": "rund",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 78,
+    "lemma": "eckig",
+    "translationRu": "угловатый",
+    "baseForm": "eckig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 79,
+    "lemma": "nass",
+    "translationRu": "мокрый",
+    "baseForm": "nass",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "animal"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 80,
+    "lemma": "trocken",
+    "translationRu": "сухой",
+    "baseForm": "trocken",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "food"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 81,
+    "lemma": "heiß",
+    "translationRu": "горячий",
+    "baseForm": "heiß",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "food"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 82,
+    "lemma": "kühl",
+    "translationRu": "прохладный",
+    "baseForm": "kühl",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "food",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 83,
+    "lemma": "ernst",
+    "translationRu": "серьёзный",
+    "baseForm": "ernst",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 84,
+    "lemma": "lustig",
+    "translationRu": "весёлый",
+    "baseForm": "lustig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "idea"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 86,
+    "lemma": "selten",
+    "translationRu": "редкий",
+    "baseForm": "selten",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "animal",
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 87,
+    "lemma": "häufig",
+    "translationRu": "частый",
+    "baseForm": "häufig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 88,
+    "lemma": "einfach",
+    "translationRu": "простой",
+    "baseForm": "einfach",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 89,
+    "lemma": "kompliziert",
+    "translationRu": "сложный",
+    "baseForm": "kompliziert",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 90,
+    "lemma": "ähnlich",
+    "translationRu": "похожий",
+    "baseForm": "ähnlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 91,
+    "lemma": "verschieden",
+    "translationRu": "различный",
+    "baseForm": "verschieden",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 92,
+    "lemma": "echt",
+    "translationRu": "настоящий",
+    "baseForm": "echt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "person",
+      "idea"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 93,
+    "lemma": "fremd",
+    "translationRu": "чужой",
+    "baseForm": "fremd",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place"
+    ],
+    "level": "A2"
+  },
+  {
+    "id": 94,
+    "lemma": "privat",
+    "translationRu": "частный",
+    "baseForm": "privat",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 95,
+    "lemma": "öffentlich",
+    "translationRu": "общественный",
+    "baseForm": "öffentlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place",
+      "object"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 96,
+    "lemma": "lokal",
+    "translationRu": "местный",
+    "baseForm": "lokal",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place",
+      "food",
+      "object"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 97,
+    "lemma": "zentral",
+    "translationRu": "центральный",
+    "baseForm": "zentral",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 98,
+    "lemma": "eng",
+    "translationRu": "тесный",
+    "baseForm": "eng",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place",
+      "object"
+    ],
+    "level": "B1"
+  },
+  {
+    "id": 99,
+    "lemma": "hellgrün",
+    "translationRu": "светло-зелёный",
+    "baseForm": "hellgrün",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "B1"
+  },
+  {
+    "lemma": "wunderbar",
+    "translationRu": "чудесный",
+    "baseForm": "wunderbar",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "food",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 100
+  },
+  {
+    "lemma": "herrlich",
+    "translationRu": "великолепный",
+    "baseForm": "herrlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "food",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 101
+  },
+  {
+    "lemma": "schlimm",
+    "translationRu": "тяжёлый",
+    "baseForm": "schlimm",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 102
+  },
+  {
+    "lemma": "hübsch",
+    "translationRu": "красивый",
+    "baseForm": "hübsch",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 103
+  },
+  {
+    "lemma": "hässlich",
+    "translationRu": "уродливый",
+    "baseForm": "hässlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "animal",
+      "place"
+    ],
+    "level": "A2",
+    "id": 104
+  },
+  {
+    "lemma": "unfreundlich",
+    "translationRu": "недружелюбный",
+    "baseForm": "unfreundlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2",
+    "id": 105
+  },
+  {
+    "lemma": "unhöflich",
+    "translationRu": "невежливый",
+    "baseForm": "unhöflich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2",
+    "id": 106
+  },
+  {
+    "lemma": "faul",
+    "translationRu": "ленивый",
+    "baseForm": "faul",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A2",
+    "id": 107
+  },
+  {
+    "lemma": "dumm",
+    "translationRu": "глупый",
+    "baseForm": "dumm",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A2",
+    "id": 108
+  },
+  {
+    "lemma": "froh",
+    "translationRu": "радостный",
+    "baseForm": "froh",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal"
+    ],
+    "level": "A2",
+    "id": 109
+  },
+  {
+    "lemma": "zufrieden",
+    "translationRu": "довольный",
+    "baseForm": "zufrieden",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2",
+    "id": 110
+  },
+  {
+    "lemma": "unzufrieden",
+    "translationRu": "недовольный",
+    "baseForm": "unzufrieden",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person"
+    ],
+    "level": "A2",
+    "id": 111
+  },
+  {
+    "lemma": "einsam",
+    "translationRu": "одинокий",
+    "baseForm": "einsam",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place"
+    ],
+    "level": "A2",
+    "id": 112
+  },
+  {
+    "lemma": "beliebt",
+    "translationRu": "популярный",
+    "baseForm": "beliebt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "object",
+      "place",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 113
+  },
+  {
+    "lemma": "berühmt",
+    "translationRu": "знаменитый",
+    "baseForm": "berühmt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place",
+      "object"
+    ],
+    "level": "A2",
+    "id": 114
+  },
+  {
+    "lemma": "beruflich",
+    "translationRu": "профессиональный",
+    "baseForm": "beruflich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 115
+  },
+  {
+    "lemma": "offiziell",
+    "translationRu": "официальный",
+    "baseForm": "offiziell",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place",
+      "object",
+      "idea",
+      "person"
+    ],
+    "level": "A2",
+    "id": 116
+  },
+  {
+    "lemma": "üblich",
+    "translationRu": "обычный",
+    "baseForm": "üblich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea",
+      "place"
+    ],
+    "level": "A2",
+    "id": 117
+  },
+  {
+    "lemma": "ungewöhnlich",
+    "translationRu": "необычный",
+    "baseForm": "ungewöhnlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea",
+      "place",
+      "person"
+    ],
+    "level": "A2",
+    "id": 118
+  },
+  {
+    "lemma": "normal",
+    "translationRu": "обычный",
+    "baseForm": "normal",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea",
+      "person",
+      "place"
+    ],
+    "level": "A2",
+    "id": 119
+  },
+  {
+    "lemma": "besonders",
+    "translationRu": "особенный",
+    "baseForm": "besonders",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea",
+      "place"
+    ],
+    "level": "A2",
+    "id": 120
+  },
+  {
+    "lemma": "eigen",
+    "translationRu": "собственный",
+    "baseForm": "eigen",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "idea",
+      "person"
+    ],
+    "level": "A2",
+    "id": 121
+  },
+  {
+    "lemma": "gleich",
+    "translationRu": "одинаковый",
+    "baseForm": "gleich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "person",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 122
+  },
+  {
+    "lemma": "anders",
+    "translationRu": "иной",
+    "baseForm": "anders",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea",
+      "person",
+      "place"
+    ],
+    "level": "A2",
+    "id": 123
+  },
+  {
+    "lemma": "gemeinsam",
+    "translationRu": "общий",
+    "baseForm": "gemeinsam",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea",
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 124
+  },
+  {
+    "lemma": "krumm",
+    "translationRu": "кривой",
+    "baseForm": "krumm",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 125
+  },
+  {
+    "lemma": "flach",
+    "translationRu": "плоский",
+    "baseForm": "flach",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 126
+  },
+  {
+    "lemma": "tief",
+    "translationRu": "глубокий",
+    "baseForm": "tief",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place",
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 127
+  },
+  {
+    "lemma": "dick",
+    "translationRu": "толстый",
+    "baseForm": "dick",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal",
+      "object"
+    ],
+    "level": "A2",
+    "id": 128
+  },
+  {
+    "lemma": "dünn",
+    "translationRu": "тонкий",
+    "baseForm": "dünn",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "animal",
+      "object"
+    ],
+    "level": "A2",
+    "id": 129
+  },
+  {
+    "lemma": "fest",
+    "translationRu": "прочный",
+    "baseForm": "fest",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 130
+  },
+  {
+    "lemma": "locker",
+    "translationRu": "рыхлый",
+    "baseForm": "locker",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "A2",
+    "id": 131
+  },
+  {
+    "lemma": "stabil",
+    "translationRu": "прочный",
+    "baseForm": "stabil",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 132
+  },
+  {
+    "lemma": "kaputt",
+    "translationRu": "сломанный",
+    "baseForm": "kaputt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture",
+      "place"
+    ],
+    "level": "A2",
+    "id": 133
+  },
+  {
+    "lemma": "defekt",
+    "translationRu": "неисправный",
+    "baseForm": "defekt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 134
+  },
+  {
+    "lemma": "brauchbar",
+    "translationRu": "пригодный",
+    "baseForm": "brauchbar",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 135
+  },
+  {
+    "lemma": "nützlich",
+    "translationRu": "полезный",
+    "baseForm": "nützlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 136
+  },
+  {
+    "lemma": "unnütz",
+    "translationRu": "бесполезный",
+    "baseForm": "unnütz",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 137
+  },
+  {
+    "lemma": "wertvoll",
+    "translationRu": "ценный",
+    "baseForm": "wertvoll",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 138
+  },
+  {
+    "lemma": "wertlos",
+    "translationRu": "не имеющий ценности",
+    "baseForm": "wertlos",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "idea"
+    ],
+    "level": "A2",
+    "id": 139
+  },
+  {
+    "lemma": "aktuell",
+    "translationRu": "актуальный",
+    "baseForm": "aktuell",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea",
+      "object"
+    ],
+    "level": "A2",
+    "id": 140
+  },
+  {
+    "lemma": "traditionell",
+    "translationRu": "традиционный",
+    "baseForm": "traditionell",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea",
+      "place",
+      "object",
+      "person"
+    ],
+    "level": "A2",
+    "id": 141
+  },
+  {
+    "lemma": "klassisch",
+    "translationRu": "классический",
+    "baseForm": "klassisch",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea",
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 142
+  },
+  {
+    "lemma": "klar",
+    "translationRu": "ясный",
+    "baseForm": "klar",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea",
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 143
+  },
+  {
+    "lemma": "undeutlich",
+    "translationRu": "нечёткий",
+    "baseForm": "undeutlich",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "idea",
+      "object"
+    ],
+    "level": "A2",
+    "id": 144
+  },
+  {
+    "lemma": "still",
+    "translationRu": "тихий",
+    "baseForm": "still",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "place",
+      "person",
+      "object"
+    ],
+    "level": "A2",
+    "id": 145
+  },
+  {
+    "lemma": "unruhig",
+    "translationRu": "беспокойный",
+    "baseForm": "unruhig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "person",
+      "place"
+    ],
+    "level": "A2",
+    "id": 146
+  },
+  {
+    "lemma": "salzig",
+    "translationRu": "солёный",
+    "baseForm": "salzig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food"
+    ],
+    "level": "A2",
+    "id": 147
+  },
+  {
+    "lemma": "bitter",
+    "translationRu": "горький",
+    "baseForm": "bitter",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food"
+    ],
+    "level": "A2",
+    "id": 148
+  },
+  {
+    "lemma": "fett",
+    "translationRu": "жирный",
+    "baseForm": "fett",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food",
+      "person",
+      "animal"
+    ],
+    "level": "A2",
+    "id": 149
+  },
+  {
+    "lemma": "mager",
+    "translationRu": "постный",
+    "baseForm": "mager",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food",
+      "person",
+      "animal"
+    ],
+    "level": "A2",
+    "id": 150
+  },
+  {
+    "lemma": "saftig",
+    "translationRu": "сочный",
+    "baseForm": "saftig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food"
+    ],
+    "level": "A2",
+    "id": 151
+  },
+  {
+    "lemma": "knusprig",
+    "translationRu": "хрустящий",
+    "baseForm": "knusprig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food"
+    ],
+    "level": "A2",
+    "id": 152
+  },
+  {
+    "lemma": "mild",
+    "translationRu": "мягкий",
+    "baseForm": "mild",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food",
+      "person"
+    ],
+    "level": "A2",
+    "id": 153
+  },
+  {
+    "lemma": "scharf",
+    "translationRu": "острый",
+    "baseForm": "scharf",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "food",
+      "object",
+      "person"
+    ],
+    "level": "A2",
+    "id": 154
+  },
+  {
+    "lemma": "weiß",
+    "translationRu": "белый",
+    "baseForm": "weiß",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "person",
+      "animal",
+      "place",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 155
+  },
+  {
+    "lemma": "schwarz",
+    "translationRu": "чёрный",
+    "baseForm": "schwarz",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "person",
+      "animal",
+      "place",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 156
+  },
+  {
+    "lemma": "rot",
+    "translationRu": "красный",
+    "baseForm": "rot",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "person",
+      "animal",
+      "place",
+      "furniture",
+      "food"
+    ],
+    "level": "A2",
+    "id": 157
+  },
+  {
+    "lemma": "grün",
+    "translationRu": "зелёный",
+    "baseForm": "grün",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "animal",
+      "food",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 158
+  },
+  {
+    "lemma": "blau",
+    "translationRu": "синий",
+    "baseForm": "blau",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "animal",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 159
+  },
+  {
+    "lemma": "gelb",
+    "translationRu": "жёлтый",
+    "baseForm": "gelb",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "animal",
+      "food"
+    ],
+    "level": "A2",
+    "id": 160
+  },
+  {
+    "lemma": "grau",
+    "translationRu": "серый",
+    "baseForm": "grau",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "animal",
+      "person"
+    ],
+    "level": "A2",
+    "id": 161
+  },
+  {
+    "lemma": "braun",
+    "translationRu": "коричневый",
+    "baseForm": "braun",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place",
+      "animal",
+      "person",
+      "food"
+    ],
+    "level": "A2",
+    "id": 162
+  },
+  {
+    "lemma": "golden",
+    "translationRu": "золотой",
+    "baseForm": "golden",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 163
+  },
+  {
+    "lemma": "silbern",
+    "translationRu": "серебряный",
+    "baseForm": "silbern",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 164
+  },
+  {
+    "lemma": "hölzern",
+    "translationRu": "деревянный",
+    "baseForm": "hölzern",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 165
+  },
+  {
+    "lemma": "eisern",
+    "translationRu": "железный",
+    "baseForm": "eisern",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 166
+  },
+  {
+    "lemma": "wollen",
+    "translationRu": "шерстяной",
+    "baseForm": "wollen",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "furniture"
+    ],
+    "level": "A2",
+    "id": 167
+  },
+  {
+    "lemma": "glatt",
+    "translationRu": "гладкий",
+    "baseForm": "glatt",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 168
+  },
+  {
+    "lemma": "rau",
+    "translationRu": "шероховатый",
+    "baseForm": "rau",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 169
+  },
+  {
+    "lemma": "spitz",
+    "translationRu": "острый",
+    "baseForm": "spitz",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "A2",
+    "id": 170
+  },
+  {
+    "lemma": "stumpf",
+    "translationRu": "тупой",
+    "baseForm": "stumpf",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "person"
+    ],
+    "level": "A2",
+    "id": 171
+  },
+  {
+    "lemma": "quadratisch",
+    "translationRu": "квадратный",
+    "baseForm": "quadratisch",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "A2",
+    "id": 172
+  },
+  {
+    "lemma": "dreieckig",
+    "translationRu": "треугольный",
+    "baseForm": "dreieckig",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "A2",
+    "id": 173
+  },
+  {
+    "lemma": "oval",
+    "translationRu": "овальный",
+    "baseForm": "oval",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object"
+    ],
+    "level": "A2",
+    "id": 174
+  },
+  {
+    "lemma": "schief",
+    "translationRu": "кривой",
+    "baseForm": "schief",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 175
+  },
+  {
+    "lemma": "gerade",
+    "translationRu": "прямой",
+    "baseForm": "gerade",
+    "irregularStem": null,
+    "undeclinable": false,
+    "categories": [
+      "object",
+      "place"
+    ],
+    "level": "A2",
+    "id": 176
+  }
+]
